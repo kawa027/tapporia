@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pulse Playground</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700&display=swap"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <canvas id="stage" aria-label="Interactive visual stage"></canvas>
+    <button
+      id="soundToggle"
+      class="sound-toggle"
+      type="button"
+      aria-label="Mute or unmute audio"
+      aria-pressed="false"
+      title="Toggle sound"
+    >
+      ♪
+    </button>
+    <div id="cornerLogo" class="corner-logo" aria-hidden="true">Tapporia</div>
+    <div id="hud" class="hud">
+      <h1 class="hud-logo">Tapporia</h1>
+      <p class="hud-tip">click and drag or press any keys.</p>
+      <label class="hud-toggle">
+        <input id="backtrackToggle" type="checkbox" checked />
+        <span class="hud-check" aria-hidden="true"></span>
+        <span class="hud-toggle-text">Backtrack</span>
+      </label>
+    </div>
+
+    <script type="module" src="./app.js?v=20260216-1"></script>
+  </body>
+</html>
